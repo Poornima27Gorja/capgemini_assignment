@@ -1,0 +1,7 @@
+services:
+  test1:
+    build: .
+    image: compose_test
+    ports:
+      - "8080:8080"
+  

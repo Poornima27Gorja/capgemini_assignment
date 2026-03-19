@@ -1,0 +1,40 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------------< com.lpu:mobile >---------------------------
+[INFO] Building mobile 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.1:clean (default-clean) @ mobile ---
+[INFO] Deleting C:\Users\DELL\Desktop\assignement\micro-services\mobile\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ mobile ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ mobile ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 4 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ mobile ---
+[INFO] skip non existing resourceDirectory C:\Users\DELL\Desktop\assignement\micro-services\mobile\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ mobile ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ mobile ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ mobile ---
+[INFO] Building jar: C:\Users\DELL\Desktop\assignement\micro-services\mobile\target\mobile-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:3.5.11:repackage (repackage) @ mobile ---
+[INFO] Replacing main artifact C:\Users\DELL\Desktop\assignement\micro-services\mobile\target\mobile-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\DELL\Desktop\assignement\micro-services\mobile\target\mobile-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.785 s
+[INFO] Finished at: 2026-03-16T15:41:18+05:30
+[INFO] ------------------------------------------------------------------------

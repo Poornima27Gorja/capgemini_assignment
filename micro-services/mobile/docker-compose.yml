@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+
+  postgres:
+    image: postgres
+    container_name: postgres-container
+    environment:
+      POSTGRES_DB: mobiledb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5433:5432"
+	volumes:
+	 - postgres-data:/var/lib/postgresql/data
+
+  mobile:
+    build: .
+    container_name: mobile-container
+    ports:
+      - "8081:8080"
+    depends_on:
+      - postgres
+	volumes:
+	 - mobile-volume:/app
+		
+volumes:
+	mobile-volume:
+	postgres-data
